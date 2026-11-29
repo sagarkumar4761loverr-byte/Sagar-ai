@@ -1,4 +1,4 @@
-name: Build APK
+Build APK
 on: [push, workflow_dispatch]
 jobs:
   build:
@@ -13,4 +13,4 @@ jobs:
       - run: gradle assembleDebug
         working-directory: SagarAI
       - uses: actions/upload-artifact@v4
-        with: { name: SAGAR-AI-apk, path: SagarAI/app/build/outputs/apk/debug/app-debug.apk }
+        with: { name: SAGAR-AI-apk, path: SagarAI/app/build/outputs/apk/debug/app-debug.apk
